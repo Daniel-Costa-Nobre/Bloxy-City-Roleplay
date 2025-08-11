@@ -1,8 +1,9 @@
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
 -- Get plates folder
 local platesfolder = workspace.Place.LocationPlates:GetChildren()
 
 -- Structures folder
-local structuresFolder = workspace.Place.Houses
+local structuresFolder = ReplicatedStorage.PlaceUnloaded.Houses
 
 -- Possible Structures
 local possibleStructures = {
